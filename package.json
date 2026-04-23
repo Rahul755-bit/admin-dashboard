@@ -1,0 +1,11 @@
+{
+  "name": "admin-dashboard-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix admin-dashboard run dev",
+    "build": "npm --prefix admin-dashboard run build",
+    "start": "npm --prefix admin-dashboard run start",
+    "lint": "npm --prefix admin-dashboard run lint",
+    "typecheck": "npm --prefix admin-dashboard exec tsc --noEmit"
+  }
+}
